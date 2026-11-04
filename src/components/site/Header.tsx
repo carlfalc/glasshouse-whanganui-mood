@@ -60,9 +60,13 @@ const Header = () => {
               key={item.label}
               to={item.to}
               className={({ isActive }) =>
-                `text-[11px] uppercase tracked hover:text-brass transition-colors duration-500 ${
-                  darkText ? "text-charcoal" : "text-cream/85"
-                } ${isActive ? "!text-brass" : ""}`
+                item.to === "/modern-dining-not-fine-dining"
+                  ? `text-[11px] uppercase tracked font-bold px-4 py-2 border-2 border-brass transition-all duration-300 hover:bg-brass hover:text-charcoal hover:scale-105 ${
+                      isActive ? "bg-brass text-charcoal" : darkText ? "text-charcoal" : "text-brass"
+                    }`
+                  : `text-[11px] uppercase tracked hover:text-brass transition-colors duration-500 ${
+                      darkText ? "text-charcoal" : "text-cream/85"
+                    } ${isActive ? "!text-brass" : ""}`
               }
             >
               {item.label}
