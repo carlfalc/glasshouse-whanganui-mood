@@ -14,6 +14,7 @@ import InHouseCoffee from "./pages/InHouseCoffee.tsx";
 import Contact from "./pages/Contact.tsx";
 import Unsubscribe from "./pages/Unsubscribe.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import ModernDining from "./pages/ModernDining.tsx";
 import AdminLogin from "./pages/coffee/AdminLogin.tsx";
 import AdminHome from "./pages/coffee/AdminHome.tsx";
 import AdminOrders from "./pages/coffee/AdminOrders.tsx";
@@ -34,6 +35,8 @@ const App = () => (
           <Route path="/menus/brunch-lunch" element={<Navigate to="/menus" replace />} />
           <Route path="/menus/dinner" element={<Navigate to="/menus" replace />} />
           <Route path="/menus/room-service" element={<Navigate to="/menus" replace />} />
+          <Route path="/modern-dining-not-fine-dining" element={<ModernDining />} />
+          <Route path="/moderndiningnotfinedining" element={<Navigate to="/modern-dining-not-fine-dining" replace />} />
           <Route path="/about" element={<About />} />
           <Route path="/our-people" element={<OurPeople />} />
           <Route path="/culinary-specialists" element={<CulinarySpecialists />} />
