@@ -10,22 +10,22 @@ type Member = {
 const executiveChef: Member = {
   name: "Matthew Tressider",
   role: "Executive Chef",
-  bio: "Bio coming soon.",
+  bio: "",
 };
 
 const sousChefs: Member[] = [
-  { name: "Robbie Beint", role: "Sous Chef", bio: "Bio coming soon." },
-  { name: "Kumar Sanket", role: "Sous Chef", bio: "Bio coming soon." },
-  { name: "Naureen Shaik", role: "Sous Chef", bio: "Bio coming soon." },
-  { name: "Muhammad Rehan", role: "Sous Chef", bio: "Bio coming soon." },
-  { name: "Saroj Bhandari", role: "Sous Chef", bio: "Bio coming soon." },
-  { name: "Andrey Kiselev", role: "Sous Chef", bio: "Bio coming soon." },
+  { name: "Robbie Beint", role: "Sous Chef", bio: "" },
+  { name: "Kumar Sanket", role: "Sous Chef", bio: "" },
+  { name: "Naureen Shaik", role: "Sous Chef", bio: "" },
+  { name: "Muhammad Rehan", role: "Sous Chef", bio: "" },
+  { name: "Saroj Bhandari", role: "Sous Chef", bio: "" },
+  { name: "Andrey Kiselev", role: "Sous Chef", bio: "" },
 ];
 
 const breakfastChef: Member = {
   name: "Nicola Wright",
   role: "Breakfast Chef",
-  bio: "Bio coming soon.",
+  bio: "",
 };
 
 const Card = ({ name, role, bio }: Member) => (
@@ -38,7 +38,7 @@ const Card = ({ name, role, bio }: Member) => (
         loading="lazy"
       />
     </div>
-    <h3 className="font-serif text-xl text-cream mt-4">{name}</h3>
+    <h2 className="font-serif text-xl text-cream mt-4">{name}</h2>
     <p className="text-[11px] uppercase tracked text-brass mt-1">{role}</p>
     {bio && bio.trim() && !/bio coming soon/i.test(bio) && (
       <p className="text-sm text-cream/65 mt-3 leading-relaxed">{bio}</p>
