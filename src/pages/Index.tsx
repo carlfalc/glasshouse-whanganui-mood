@@ -74,6 +74,16 @@ const Index = () => {
         </div>
       </section>
 
+      {/* MYTH BUSTER */}
+      <section className="bg-brass text-charcoal">
+        <div className="container-narrow py-14 md:py-20 max-w-4xl text-center">
+          <p className="text-[11px] uppercase tracked mb-5">Dispelling the myth</p>
+          <p className="font-serif text-2xl md:text-4xl leading-snug">
+            We are not fine dining. We are modern dining at economical prices for everyone.
+          </p>
+        </div>
+      </section>
+
       {/* INTRO */}
       <section className="bg-cream text-charcoal">
         <div className="container-narrow py-28 md:py-36 max-w-3xl text-center">
