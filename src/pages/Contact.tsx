@@ -16,27 +16,10 @@ const Contact = () => {
     e.preventDefault();
     setSending(true);
     try {
-      const key = `contact-${Date.now()}`;
-      const { error } = await supabase.functions.invoke("send-transactional-email", {
-        body: {
-          templateName: "contact-notification",
-          recipientEmail: "Info@glass-house.co.nz",
-          idempotencyKey: `contact-notify-${key}`,
-          templateData: form,
-        },
+      const { error } = await supabase.functions.invoke("contact-form", {
+        body: form,
       });
       if (error) throw error;
-
-      if (form.email) {
-        await supabase.functions.invoke("send-transactional-email", {
-          body: {
-            templateName: "contact-confirmation",
-            recipientEmail: form.email,
-            idempotencyKey: `contact-confirm-${key}`,
-            templateData: { name: form.name },
-          },
-        });
-      }
 
       toast.success("Thanks for thinking of us — we'll be in contact as soon as possible.");
       setSubmitted(true);
