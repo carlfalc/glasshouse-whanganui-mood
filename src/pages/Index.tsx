@@ -4,6 +4,7 @@ import TileLink from "@/components/site/TileLink";
 import { useHeroTheme } from "@/components/site/HeroThemeContext";
 import { Link } from "react-router-dom";
 import BookingDialog from "@/components/site/BookingDialog";
+import ModernDiningDialog from "@/components/site/ModernDiningDialog";
 import heroGlasshouse from "@/assets/hero-glasshouse-logo.png";
 import menuBrunch from "@/assets/menu-brunch.jpg";
 import aboutHero from "@/assets/about-hero.jpg";
@@ -11,6 +12,7 @@ import culinarySpecialistsTile from "@/assets/culinary-specialists-tile.jpg";
 
 const Index = () => {
   const [bookingOpen, setBookingOpen] = useState(false);
+  const [modernOpen, setModernOpen] = useState(false);
   const { setLightImageActive } = useHeroTheme();
 
   useEffect(() => {
@@ -51,6 +53,13 @@ const Index = () => {
               06 242 4177
             </a>
           </div>
+          <button
+            onClick={() => setModernOpen(true)}
+            className="group mt-6 inline-flex flex-col items-start text-left border border-brass bg-charcoal/60 backdrop-blur-sm px-6 py-4 transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:bg-brass hover:shadow-2xl"
+          >
+            <span className="font-serif text-xl md:text-2xl text-cream group-hover:text-charcoal">Modern, not fine dining</span>
+            <span className="mt-1 text-[11px] uppercase tracked text-brass group-hover:text-charcoal">Tap to find out more →</span>
+          </button>
         </div>
 
         <div className="relative z-10 h-full container-narrow flex flex-col justify-end pb-10 md:pb-14">
@@ -140,6 +149,7 @@ const Index = () => {
       </section>
 
       <BookingDialog open={bookingOpen} onOpenChange={setBookingOpen} />
+      <ModernDiningDialog open={modernOpen} onOpenChange={setModernOpen} />
     </Layout>
   );
 };
