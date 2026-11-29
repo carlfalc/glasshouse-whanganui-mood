@@ -37,7 +37,7 @@ const Index = () => {
         
         <div className="absolute top-24 md:top-28 left-0 right-0 z-20 container-narrow fade-up">
           <p className="text-cream text-[11px] md:text-sm uppercase tracked max-w-md whitespace-pre-line">
-            {"MONDAY 4PM TO 8PM, TUES-THURS 3PM TO LATE - OPEN ALL DAY FRIDAYS & SATURDAYS, SUNDAY 10AM TO 3PM"}
+            {"MONDAY 4PM TO 8PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-4">
             <button
@@ -129,7 +129,7 @@ const Index = () => {
               <div className="pt-6 space-y-1 text-charcoal/80">
                 <p className="text-[11px] uppercase tracking-wider text-brass mb-2">Opening Hours</p>
                 <p className="whitespace-pre-line">
-                  MONDAY 4PM TO 8PM, TUES-THURS 3PM TO LATE - OPEN ALL DAY FRIDAYS & SATURDAYS, SUNDAY 10AM TO 3PM
+                  {"MONDAY 4PM TO 8PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
                 </p>
               </div>
             </div>

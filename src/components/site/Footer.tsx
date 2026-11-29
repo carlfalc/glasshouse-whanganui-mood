@@ -35,8 +35,8 @@ const Footer = () => {
           <p className="text-sm text-cream/70 leading-relaxed whitespace-pre-line">
             MONDAY 4PM - 8PM{"\n"}
             TUESDAY - THURS 3PM TO LATE{"\n"}
-            FRIDAY/SATURDAY 10AM TO LATE{"\u00A0"}{"\n"}
-            SUNDAY 10AM TO 3PM
+            FRIDAY/SATURDAY 2PM TO LATE{"\n"}
+            SUNDAY CLOSED
           </p>
           <div className="flex gap-4 mt-6">
             <a href="#" aria-label="Instagram" className="text-cream/70 hover:text-brass"><Instagram size={18} /></a>
