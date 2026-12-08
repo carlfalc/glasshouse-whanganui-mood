@@ -14,7 +14,6 @@ const executiveChef: Member = {
 };
 
 const sousChefs: Member[] = [
-  { name: "Robbie Beint", role: "Sous Chef", bio: "" },
   { name: "Kumar Sanket", role: "Sous Chef", bio: "" },
   { name: "Naureen Shaik", role: "Sous Chef", bio: "" },
   { name: "Muhammad Rehan", role: "Sous Chef", bio: "" },
