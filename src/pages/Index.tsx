@@ -36,22 +36,24 @@ const Index = () => {
 
         
         <div className="absolute top-24 md:top-28 left-0 right-0 z-20 container-narrow fade-up">
-          <p className="text-cream text-[11px] md:text-sm uppercase tracked max-w-md whitespace-pre-line">
-            {"MONDAY 4PM TO 8PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
-          </p>
-          <div className="mt-5 flex flex-wrap items-center gap-4">
+          <div className="max-w-md">
+            <p className="text-cream text-[11px] md:text-sm uppercase tracked whitespace-pre-line">
+              {"MONDAY 4PM TO 9PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
+            </p>
+            <a
+              href="tel:062424177"
+              className="mt-2 inline-block text-cream text-[11px] md:text-sm uppercase tracked hover:text-brass transition-colors"
+            >
+              06 242 4177
+            </a>
+          </div>
+          <div className="mt-5">
             <button
               onClick={() => setBookingOpen(true)}
               className="inline-block text-[11px] uppercase tracked px-7 py-4 bg-brass text-charcoal hover:bg-brass/90 transition-colors"
             >
               Book Now
             </button>
-            <a
-              href="tel:062424177"
-              className="text-cream text-[11px] md:text-sm uppercase tracked hover:text-brass transition-colors"
-            >
-              06 242 4177
-            </a>
           </div>
           <button
             onClick={() => setModernOpen(true)}
@@ -129,7 +131,7 @@ const Index = () => {
               <div className="pt-6 space-y-1 text-charcoal/80">
                 <p className="text-[11px] uppercase tracking-wider text-brass mb-2">Opening Hours</p>
                 <p className="whitespace-pre-line">
-                  {"MONDAY 4PM TO 8PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
+                  {"MONDAY 4PM TO 9PM\nTUES-THURS 3PM TO LATE\nFRI-SAT 2PM TO LATE\nSUNDAY CLOSED"}
                 </p>
               </div>
             </div>

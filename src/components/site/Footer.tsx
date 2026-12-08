@@ -33,7 +33,7 @@ const Footer = () => {
         <div>
           <h4 className="text-[11px] uppercase tracked text-brass mb-6">Hours</h4>
           <p className="text-sm text-cream/70 leading-relaxed whitespace-pre-line">
-            MONDAY 4PM - 8PM{"\n"}
+            MONDAY 4PM - 9PM{"\n"}
             TUESDAY - THURS 3PM TO LATE{"\n"}
             FRIDAY/SATURDAY 2PM TO LATE{"\n"}
             SUNDAY CLOSED
