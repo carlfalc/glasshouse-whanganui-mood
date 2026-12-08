@@ -21,12 +21,6 @@ const sousChefs: Member[] = [
   { name: "Andrey Kiselev", role: "Sous Chef", bio: "" },
 ];
 
-const breakfastChef: Member = {
-  name: "Nicola Wright",
-  role: "Breakfast Chef",
-  bio: "",
-};
-
 const Card = ({ name, role, bio }: Member) => (
   <div className="text-center">
     <div className="aspect-[3/4] overflow-hidden rounded-sm">
@@ -49,7 +43,7 @@ const Card = ({ name, role, bio }: Member) => (
 const OurPeople = () => (
   <Layout
     title="Our People — Glass House Whanganui"
-    description="Meet the team behind Glass House at The Avenue Hotel, Whanganui — our Executive Chef, Sous Chefs and Breakfast Chef."
+    description="Meet the team behind Glass House at The Avenue Hotel, Whanganui — our Executive Chef and Sous Chefs."
   >
     <section className="pt-40 pb-12 text-center container-narrow">
       <p className="text-[11px] uppercase tracked text-brass mb-6">The Avenue Hotel • Whanganui</p>
@@ -68,11 +62,6 @@ const OurPeople = () => (
         {sousChefs.map((m) => (
           <Card key={m.name} {...m} />
         ))}
-      </div>
-
-      {/* Breakfast Chef */}
-      <div className="max-w-xs mx-auto">
-        <Card {...breakfastChef} />
       </div>
     </section>
   </Layout>
