@@ -20,6 +20,21 @@ const Menus = () => {
         <h1 className="font-serif text-5xl md:text-6xl text-cream">Menus</h1>
         <div className="w-12 h-px bg-brass mx-auto mt-8" />
       </section>
+      <section className="container-narrow pb-12">
+        <div className="max-w-2xl mx-auto border border-brass/30 bg-charcoal/60 px-6 py-8 text-center">
+          <p className="text-[11px] uppercase tracked text-brass mb-4">A quick note</p>
+          <p className="font-serif italic text-lg md:text-xl text-cream/85 leading-relaxed">
+            We apologise, but we are now closed for brunch and lunch. Please check our opening
+            times for our afternoon dinner menu.
+          </p>
+          <a
+            href="/"
+            className="inline-block mt-5 text-[11px] uppercase tracked text-brass hover:text-cream transition-colors"
+          >
+            See our opening times
+          </a>
+        </div>
+      </section>
       <section className="container-narrow pb-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           <TileLink to="/menus" image={menuDinner} label="Dinner" onClick={(e) => { e.preventDefault(); setDinnerOpen(true); }} />
